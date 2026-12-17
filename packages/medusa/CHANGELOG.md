@@ -1,5 +1,72 @@
 # Change Log
 
+## 2.24.4
+
+### Patch Changes
+
+- Updated dependencies [[`c48790a`](https://github.com/medusajs/medusa/commit/c48790a70c0d216188972e44c79c21eec05aea3b)]:
+  - @medusajs/core-flows@2.24.4
+  - @medusajs/analytics@2.24.4
+  - @medusajs/api-key@2.24.4
+  - @medusajs/audit@2.24.4
+  - @medusajs/auth@2.24.4
+  - @medusajs/caching@2.24.4
+  - @medusajs/cart@2.24.4
+  - @medusajs/currency@2.24.4
+  - @medusajs/customer@2.24.4
+  - @medusajs/file@2.24.4
+  - @medusajs/fulfillment@2.24.4
+  - @medusajs/index@2.24.4
+  - @medusajs/inventory@2.24.4
+  - @medusajs/link-modules@2.24.4
+  - @medusajs/locking@2.24.4
+  - @medusajs/notification@2.24.4
+  - @medusajs/order@2.24.4
+  - @medusajs/payment@2.24.4
+  - @medusajs/pricing@2.24.4
+  - @medusajs/product@2.24.4
+  - @medusajs/promotion@2.24.4
+  - @medusajs/search-postgres@2.24.4
+  - @medusajs/rbac@2.24.4
+  - @medusajs/region@2.24.4
+  - @medusajs/sales-channel@2.24.4
+  - @medusajs/search@2.24.4
+  - @medusajs/settings@2.24.4
+  - @medusajs/stock-location@2.24.4
+  - @medusajs/store@2.24.4
+  - @medusajs/tax@2.24.4
+  - @medusajs/translation@2.24.4
+  - @medusajs/user@2.24.4
+  - @medusajs/workflow-engine-inmemory@2.24.4
+  - @medusajs/workflow-engine-redis@2.24.4
+  - @medusajs/workflows@2.24.4
+  - @medusajs/cloud@2.24.4
+  - @medusajs/draft-order@2.24.4
+  - @medusajs/admin-bundler@2.24.4
+  - @medusajs/bundler@2.24.4
+  - @medusajs/framework@2.24.4
+  - @medusajs/telemetry@2.24.4
+  - @medusajs/cache-inmemory@2.24.4
+  - @medusajs/cache-redis@2.24.4
+  - @medusajs/event-bus-local@2.24.4
+  - @medusajs/event-bus-redis@2.24.4
+  - @medusajs/analytics-local@2.24.4
+  - @medusajs/analytics-posthog@2.24.4
+  - @medusajs/auth-emailpass@2.24.4
+  - @medusajs/auth-github@2.24.4
+  - @medusajs/auth-google@2.24.4
+  - @medusajs/auth-oidc@2.24.4
+  - @medusajs/caching-redis@2.24.4
+  - @medusajs/file-local@2.24.4
+  - @medusajs/file-s3@2.24.4
+  - @medusajs/fulfillment-manual@2.24.4
+  - @medusajs/locking-postgres@2.24.4
+  - @medusajs/locking-redis@2.24.4
+  - @medusajs/notification-local@2.24.4
+  - @medusajs/notification-sendgrid@2.24.4
+  - @medusajs/payment-adyen@2.24.4
+  - @medusajs/payment-stripe@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes

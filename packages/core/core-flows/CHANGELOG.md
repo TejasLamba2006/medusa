@@ -1,5 +1,14 @@
 # @medusajs/core-flows
 
+## 2.24.4
+
+### Patch Changes
+
+- [#17398](https://github.com/medusajs/medusa/pull/17398) [`c48790a`](https://github.com/medusajs/medusa/commit/c48790a70c0d216188972e44c79c21eec05aea3b) Thanks [@smit153](https://github.com/smit153)! - fix(core-flows): serialize concurrent order fulfillment operations with a shared per-order lock
+
+- Updated dependencies []:
+  - @medusajs/framework@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes

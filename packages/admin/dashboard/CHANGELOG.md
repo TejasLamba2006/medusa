@@ -1,5 +1,15 @@
 # @medusajs/dashboard
 
+## 2.24.4
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/admin-shared@2.24.4
+  - @medusajs/js-sdk@2.24.4
+  - @medusajs/icons@2.24.4
+  - @medusajs/ui@4.3.7
+
 ## 2.24.3
 
 ### Patch Changes

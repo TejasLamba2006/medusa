@@ -1,5 +1,12 @@
 # @medusajs/auth-github
 
+## 2.24.4
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/framework@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes

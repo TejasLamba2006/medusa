@@ -1,5 +1,12 @@
 # @medusajs/admin-vite-plugin
 
+## 2.24.4
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @medusajs/admin-shared@2.24.4
+
 ## 2.24.3
 
 ### Patch Changes
